@@ -13,8 +13,8 @@ $orientation ??= $vertical ? 'vertical' : 'horizontal';
 
 $classes = Flux::classes('border-0 [print-color-adjust:exact]')
     ->add(match ($variant) {
-        'subtle' => 'bg-zinc-800/5 dark:bg-white/10',
-        default => 'bg-zinc-800/15 dark:bg-white/20',
+        'subtle' => 'bg-gray-800/5 dark:bg-white/10',
+        default => 'bg-gray-800/15 dark:bg-white/20',
     })
     ->add(match ($orientation) {
         'horizontal' => 'h-px w-full',
@@ -27,7 +27,7 @@ $classes = Flux::classes('border-0 [print-color-adjust:exact]')
     <div data-orientation="{{ $orientation }}" role="none" {{ $attributes->class('flex items-center w-full') }} data-flux-separator>
         <div class="{{ $classes }} grow"></div>
 
-        <span class="shrink mx-6 font-medium text-sm text-zinc-500 dark:text-zinc-300 whitespace-nowrap">{{ $text }}</span>
+        <span class="shrink mx-6 font-medium text-sm text-gray-500 dark:text-gray-300 whitespace-nowrap">{{ $text }}</span>
 
         <div class="{{ $classes }} grow"></div>
     </div>

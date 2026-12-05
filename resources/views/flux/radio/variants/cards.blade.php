@@ -22,7 +22,7 @@ if ($indicator === 'start' || $indicator === 'left') {
 }
 
 $iconClasses = Flux::classes()
-    ->add('inline-block mt-0.5 text-zinc-400 [ui-radio[data-checked]_&]:text-zinc-800 dark:[ui-radio[data-checked]_&]:text-white')
+    ->add('inline-block mt-0.5 text-gray-400 [ui-radio[data-checked]_&]:text-gray-800 dark:[ui-radio[data-checked]_&]:text-white')
     // When using the outline icon variant, we need to size it down to match the default icon sizes...
     ->add($iconVariant === 'outline' ? 'size-4' : '')
     ;
@@ -33,7 +33,7 @@ $classes = Flux::classes()
     ->add('rounded-lg shadow-xs')
     ->add('bg-white dark:bg-white/10 dark:hover:bg-white/15 dark:data-checked:bg-white/15')
     ->add('after:absolute after:-inset-px after:rounded-lg')
-    ->add('border border-zinc-800/15 dark:border-white/10')
+    ->add('border border-gray-800/15 dark:border-white/10')
     ->add([
         '[--haze:color-mix(in_oklab,_var(--color-accent-content),_transparent_97.5%)]',
         '[--haze-border:color-mix(in_oklab,_var(--color-accent-content),_transparent_80%)]',
@@ -49,8 +49,8 @@ $classes = Flux::classes()
             'hover:after:bg-[var(--haze-light)] dark:hover:after:bg-white/[4%] data-checked:after:bg-(--haze) hover:data-checked:after:bg-(--haze)',
         ],
         false => [
-            'data-checked:bg-zinc-50 dark:data-checked:bg-white/15 data-checked:border-zinc-800 dark:data-checked:border-white',
-            'hover:bg-zinc-50 dark:hover:bg-white/15',
+            'data-checked:bg-gray-50 dark:data-checked:bg-white/15 data-checked:border-gray-800 dark:data-checked:border-white',
+            'hover:bg-gray-50 dark:hover:bg-white/15',
         ],
     })
     ->add('[&[disabled]]:opacity-50 dark:[&[disabled]]:opacity-75 [&[disabled]]:cursor-default [&[disabled]]:pointer-events-none')

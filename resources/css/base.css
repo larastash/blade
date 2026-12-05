@@ -1,22 +1,14 @@
 @layer base {
-    :root {
-        --progress-color: #000000;
-    }
-
-    .dark {
-        --progress-color: #ffffff;
-    }
-
     html {
         @apply scrollbar-thumb-primary-500 scrollbar-track-transparent;
     }
 
     body {
-        @apply bg-color-100 text-color-900 text-sm font-sans antialiased;
+        @apply bg-base-100 text-base-900 text-sm font-sans antialiased;
     }
 
     *, ::after, ::before, ::backdrop, ::file-selector-button {
-        @apply border-color-200;
+        @apply border-base-200 outline-base-200;
     }
 
     button, a, textarea, input, select {
@@ -27,7 +19,6 @@
         cursor: pointer;
     }
 
-    /* Круговое раскрытие новой темы рисуется из JS (theme.js), стандартный кроссфейд отключаем. */
     ::view-transition-old(root),
     ::view-transition-new(root) {
         animation: none;

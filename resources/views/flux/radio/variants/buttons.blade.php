@@ -20,10 +20,10 @@ $classes = Flux::classes()
         'sm' => 'shadow-xs',
         'xs' => 'shadow-none',
     })
-    ->add('text-zinc-800 dark:text-white')
-    ->add('bg-white dark:bg-zinc-700')
+    ->add('text-gray-800 dark:text-white')
+    ->add('bg-white dark:bg-gray-700')
     ->add('after:absolute after:-inset-px after:rounded-lg')
-    ->add('border border-zinc-200 border-b-zinc-300/80 dark:border-zinc-600')
+    ->add('border border-gray-200 border-b-gray-300/80 dark:border-gray-600')
     ->add([
         '[--haze:color-mix(in_oklab,_var(--color-accent-content),_transparent_97.5%)]',
         '[--haze-border:color-mix(in_oklab,_var(--color-accent-content),_transparent_80%)]',
@@ -32,21 +32,21 @@ $classes = Flux::classes()
     ])
     ->add(match ($accent) {
         true => [
-            'hover:border-[var(--haze-border)] dark:hover:border-zinc-500',
+            'hover:border-[var(--haze-border)] dark:hover:border-gray-500',
             'dark:data-checked:bg-white/15 data-checked:border-(--color-accent) hover:data-checked:border-(--color-accent)',
             'hover:after:bg-[var(--haze-light)] dark:hover:after:bg-white/[4%] data-checked:after:bg-(--haze) hover:data-checked:after:bg-(--haze)',
         ],
         false => [
-            'hover:border-zinc-200 dark:hover:border-zinc-500',
-            'data-checked:bg-zinc-50 dark:data-checked:bg-white/15 data-checked:border-zinc-800 dark:data-checked:border-white',
-            'hover:bg-zinc-50 dark:hover:bg-zinc-600/75',
+            'hover:border-gray-200 dark:hover:border-gray-500',
+            'data-checked:bg-gray-50 dark:data-checked:bg-white/15 data-checked:border-gray-800 dark:data-checked:border-white',
+            'hover:bg-gray-50 dark:hover:bg-gray-600/75',
         ],
     })
     ->add('disabled:opacity-75 dark:disabled:opacity-75 disabled:cursor-default disabled:pointer-events-none')
     ;
 
 $iconAttributes = Flux::attributesAfter('icon:', $attributes, [
-    'class' => 'text-zinc-300 dark:text-zinc-400 in-data-checked:text-zinc-800 dark:in-data-checked:text-white',
+    'class' => 'text-gray-300 dark:text-gray-400 in-data-checked:text-gray-800 dark:in-data-checked:text-white',
     'variant' => 'micro',
 ]);
 @endphp

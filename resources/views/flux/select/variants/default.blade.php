@@ -20,16 +20,16 @@ $classes = Flux::classes()
     })
     ->add('shadow-xs border')
     ->add('bg-white dark:bg-white/10 dark:disabled:bg-white/[7%]')
-    ->add('text-zinc-700 dark:text-zinc-300 disabled:text-zinc-500 dark:disabled:text-zinc-400')
+    ->add('text-gray-700 dark:text-gray-300 disabled:text-gray-500 dark:disabled:text-gray-400')
     // Make the placeholder match the text color of standard input placeholders...
-    ->add('has-[option.placeholder:checked]:text-zinc-400 dark:has-[option.placeholder:checked]:text-zinc-400')
+    ->add('has-[option.placeholder:checked]:text-gray-400 dark:has-[option.placeholder:checked]:text-gray-400')
     // Options on Windows don't inherit dark mode styles, so we need to force them...
     // Matched as descendants rather than children so options inside an <optgroup> are covered too...
-    ->add('dark:[&_option]:bg-zinc-700 dark:[&_option]:text-white')
+    ->add('dark:[&_option]:bg-gray-700 dark:[&_option]:text-white')
     ->add('disabled:shadow-none')
     ->add($invalid
         ? 'border border-red-500'
-        : 'border border-zinc-200 border-b-zinc-300/80 dark:border-white/10'
+        : 'border border-gray-200 border-b-gray-300/80 dark:border-white/10'
     )
     ;
 @endphp

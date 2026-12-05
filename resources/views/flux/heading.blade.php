@@ -11,7 +11,7 @@ $classes = Flux::classes()
     ->add('font-medium')
     ->add(match ($accent) {
         true => 'text-[var(--color-accent-content)]',
-        default => '[:where(&)]:text-zinc-800 [:where(&)]:dark:text-white',
+        default => '[:where(&)]:text-gray-800 [:where(&)]:dark:text-white',
     })
     ->add(match ($size) {
         'xl' => 'text-2xl [&:has(+[data-flux-subheading])]:mb-2 [[data-flux-subheading]+&]:mt-2',

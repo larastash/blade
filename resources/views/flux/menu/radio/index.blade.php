@@ -33,8 +33,8 @@ $classes = Flux::classes()
     ->add('text-start text-sm font-medium')
     ->add('[[disabled]_&]:opacity-50 [&[disabled]]:opacity-50')
     ->add([
-        'text-zinc-800 data-active:bg-zinc-50 dark:text-white dark:data-active:bg-zinc-600',
-        '**:data-flux-menu-item-icon:text-zinc-400 dark:**:data-flux-menu-item-icon:text-white/60 [&[data-active]_[data-flux-menu-item-icon]]:text-current',
+        'text-gray-800 data-active:bg-gray-50 dark:text-white dark:data-active:bg-gray-600',
+        '**:data-flux-menu-item-icon:text-gray-400 dark:**:data-flux-menu-item-icon:text-white/60 [&[data-active]_[data-flux-menu-item-icon]]:text-current',
     ])
     ;
 @endphp

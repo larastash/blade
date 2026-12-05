@@ -8,7 +8,7 @@
 
 <?php if ($expandable && $heading): ?>
     <ui-disclosure {{ $attributes->class('group/disclosure') }} @if ($expanded === true) open @endif data-flux-navlist-group>
-        <button type="button" class="w-full h-10 lg:h-8 flex items-center group/disclosure-button mb-[2px] rounded-lg hover:bg-zinc-800/5 dark:hover:bg-white/[7%] text-zinc-500 hover:text-zinc-800 dark:text-white/80 dark:hover:text-white">
+        <button type="button" class="w-full h-10 lg:h-8 flex items-center group/disclosure-button mb-[2px] rounded-lg hover:bg-gray-800/5 dark:hover:bg-white/[7%] text-gray-500 hover:text-gray-800 dark:text-white/80 dark:hover:text-white">
             <div class="ps-3 pe-4">
                 <flux:icon.chevron-down class="size-3! hidden group-data-open/disclosure-button:block" />
                 <flux:icon.chevron-right class="size-3! block group-data-open/disclosure-button:hidden rtl:rotate-180" />
@@ -18,7 +18,7 @@
         </button>
 
         <div class="relative hidden data-open:block space-y-[2px] ps-7" @if ($expanded === true) data-open @endif>
-            <div class="absolute inset-y-[3px] w-px bg-zinc-200 dark:bg-white/30 start-0 ms-4"></div>
+            <div class="absolute inset-y-[3px] w-px bg-gray-200 dark:bg-white/30 start-0 ms-4"></div>
 
             {{ $slot }}
         </div>
@@ -26,7 +26,7 @@
 <?php elseif ($heading): ?>
     <div {{ $attributes->class('block space-y-[2px]') }}>
         <div class="px-3 py-2">
-            <div class="text-sm text-zinc-400 font-medium leading-none">{{ $heading }}</div>
+            <div class="text-sm text-gray-400 font-medium leading-none">{{ $heading }}</div>
         </div>
 
         <div>

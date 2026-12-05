@@ -35,9 +35,9 @@ $classes = Flux::classes()
         'pink' => 'text-pink-600 dark:text-pink-400',
         'rose' => 'text-rose-600 dark:text-rose-400',
     } : match ($variant) {
-        'strong' => '[:where(&)]:text-zinc-800 [:where(&)]:dark:text-white',
-        'subtle' => '[:where(&)]:text-zinc-400 [:where(&)]:dark:text-white/50',
-        default => '[:where(&)]:text-zinc-500 [:where(&)]:dark:text-white/70',
+        'strong' => '[:where(&)]:text-gray-800 [:where(&)]:dark:text-white',
+        'subtle' => '[:where(&)]:text-gray-400 [:where(&)]:dark:text-white/50',
+        default => '[:where(&)]:text-gray-500 [:where(&)]:dark:text-white/70',
     })
     ;
 @endphp

@@ -19,10 +19,10 @@ $classes = Flux::classes()
     })
     ->add('[[data-color]>&]:text-inherit [[data-color]>&]:decoration-current/20 dark:[[data-color]>&]:decoration-current/50 [[data-color]>&]:hover:decoration-current')
     ->add(match ($variant) {
-        'subtle' => 'text-zinc-500 dark:text-white/70 hover:text-zinc-800 dark:hover:text-white',
+        'subtle' => 'text-gray-500 dark:text-white/70 hover:text-gray-800 dark:hover:text-white',
         default => match ($accent) {
             true => 'text-[var(--color-accent-content)] decoration-[color-mix(in_oklab,var(--color-accent-content),transparent_80%)]',
-            false => 'text-zinc-800 dark:text-white decoration-zinc-800/20 dark:decoration-white/20',
+            false => 'text-gray-800 dark:text-white decoration-gray-800/20 dark:decoration-white/20',
         },
     })
     ;

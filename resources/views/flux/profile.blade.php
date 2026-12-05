@@ -17,14 +17,14 @@
 $iconTrailing = $iconTrailing ?? ($chevron ? 'chevron-down' : null);
 
 // When using the outline icon variant, we need to size it down to match the default icon sizes...
-$iconClasses = Flux::classes('text-zinc-400 dark:text-white/80 group-hover:text-zinc-800 dark:group-hover:text-white')
+$iconClasses = Flux::classes('text-gray-400 dark:text-white/80 group-hover:text-gray-800 dark:group-hover:text-white')
     ->add($iconVariant === 'outline' ? 'size-4' : '');
 
 $classes = Flux::classes()
     ->add('group flex items-center')
     ->add('rounded-lg has-data-[circle=true]:rounded-full')
     ->add('[ui-dropdown>&]:w-full') // Without this, the "name" won't get truncated in a sidebar dropdown...
-    ->add('p-1 hover:bg-zinc-800/5 dark:hover:bg-white/15')
+    ->add('p-1 hover:bg-gray-800/5 dark:hover:bg-white/15')
     ;
 @endphp
 
@@ -39,7 +39,7 @@ $classes = Flux::classes()
     </div>
 
     <?php if ($name): ?>
-        <span class="mx-2 text-sm text-zinc-500 dark:text-white/80 group-hover:text-zinc-800 dark:group-hover:text-white font-medium truncate">
+        <span class="mx-2 text-sm text-gray-500 dark:text-white/80 group-hover:text-gray-800 dark:group-hover:text-white font-medium truncate">
             {{ $name }}
         </span>
     <?php endif; ?>

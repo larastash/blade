@@ -154,18 +154,18 @@
                 '[--callout-icon:var(--color-rose-500)] dark:[--callout-icon:var(--color-rose-400)]',
             ],
             'zinc' => [
-                '[--callout-border:var(--color-zinc-200)] dark:[--callout-border:color-mix(in_oklab,var(--color-white),transparent_95%)]',
-                '[--callout-background:var(--color-zinc-50)] dark:[--callout-background:color-mix(in_oklab,var(--color-zinc-400),transparent_90%)]',
-                '[--callout-heading:var(--color-zinc-800)] dark:[--callout-heading:var(--color-zinc-200)]',
-                '[--callout-text:var(--color-zinc-500)] dark:[--callout-text:var(--color-zinc-300)]',
-                '[--callout-icon:var(--color-zinc-400)] dark:[--callout-icon:var(--color-zinc-400)]',
+                '[--callout-border:var(--color-gray-200)] dark:[--callout-border:color-mix(in_oklab,var(--color-white),transparent_95%)]',
+                '[--callout-background:var(--color-gray-50)] dark:[--callout-background:color-mix(in_oklab,var(--color-gray-400),transparent_90%)]',
+                '[--callout-heading:var(--color-gray-800)] dark:[--callout-heading:var(--color-gray-200)]',
+                '[--callout-text:var(--color-gray-500)] dark:[--callout-text:var(--color-gray-300)]',
+                '[--callout-icon:var(--color-gray-400)] dark:[--callout-icon:var(--color-gray-400)]',
             ],
             default => [
-                '[--callout-border:var(--color-zinc-200)] dark:[--callout-border:color-mix(in_oklab,var(--color-white),transparent_95%)]',
-                '[--callout-background:var(--color-white)] dark:[--callout-background:color-mix(in_oklab,var(--color-zinc-400),transparent_90%)]',
-                '[--callout-heading:var(--color-zinc-800)] dark:[--callout-heading:var(--color-zinc-200)]',
-                '[--callout-text:var(--color-zinc-500)] dark:[--callout-text:var(--color-zinc-300)]',
-                '[--callout-icon:var(--color-zinc-400)] dark:[--callout-icon:var(--color-zinc-400)]',
+                '[--callout-border:var(--color-gray-200)] dark:[--callout-border:color-mix(in_oklab,var(--color-white),transparent_95%)]',
+                '[--callout-background:var(--color-white)] dark:[--callout-background:color-mix(in_oklab,var(--color-gray-400),transparent_90%)]',
+                '[--callout-heading:var(--color-gray-800)] dark:[--callout-heading:var(--color-gray-200)]',
+                '[--callout-text:var(--color-gray-500)] dark:[--callout-text:var(--color-gray-300)]',
+                '[--callout-icon:var(--color-gray-400)] dark:[--callout-icon:var(--color-gray-400)]',
             ],
         })
         ;

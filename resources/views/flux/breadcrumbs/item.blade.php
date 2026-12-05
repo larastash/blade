@@ -17,15 +17,15 @@ $classes = Flux::classes()
     ;
 
 $linkClasses = Flux::classes()
-    ->add('text-zinc-800 dark:text-white')
-    ->add('hover:underline decoration-zinc-800/20 underline-offset-4');
+    ->add('text-gray-800 dark:text-white')
+    ->add('hover:underline decoration-gray-800/20 underline-offset-4');
 
 $staticTextClasses = Flux::classes()
     ->add('text-gray-500 dark:text-white/80')
     ;
 
 $separatorClasses = Flux::classes()
-    ->add('mx-1 text-zinc-300 dark:text-white/80')
+    ->add('mx-1 text-gray-300 dark:text-white/80')
     ->add('group-last/breadcrumb:hidden')
     ;
 

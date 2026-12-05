@@ -7,7 +7,7 @@
 <ui-toast x-data x-on:toast-show.document="! $el.closest('ui-toast-group') && $el.showToast($event.detail)" popover="manual" position="{{ $position }}" wire:ignore>
     <template>
         <div {{ $attributes->only(['class'])->class('max-w-sm in-[ui-toast-group]:max-w-auto in-[ui-toast-group]:w-xs sm:in-[ui-toast-group]:w-sm') }} data-variant="" data-flux-toast-dialog>
-            <div class="flex bg-color-50 p-3 border rounded-brand">
+            <div class="flex bg-base-0 dark:bg-base-50 p-3 border rounded-brand shadow-xs">
                 <div class="flex flex-1 items-start gap-3 overflow-hidden">
                     <div class="flex flex-1 gap-3 py-1 ps-1">
                         {{-- Success icon --}}
@@ -32,10 +32,10 @@
 
                         <div class="pt-1">
                             {{-- Heading --}}
-                            <div class="not-empty:pb-1 [&:not(:empty)+div]:font-normal font-medium text-[13px] text-color-900"><slot name="heading"></slot></div>
+                            <div class="not-empty:pb-1 [&:not(:empty)+div]:font-normal font-medium text-sm text-base-900"><slot name="heading"></slot></div>
 
                             {{-- Text --}}
-                            <div class="font-medium text-[13px] text-color-400 dark:text-color-600"><slot name="text"></slot></div>
+                            <div class="font-medium text-sm text-base-500 dark:text-base-600"><slot name="text"></slot></div>
 
                             {{-- Link --}}
                             <template name="link">
@@ -46,7 +46,7 @@
 
                     {{-- Close button --}}
                     <ui-close class="flex items-center">
-                        <button type="button" class="inline-flex justify-center items-center gap-2 bg-transparent hover:bg-color-100 disabled:opacity-50 dark:disabled:opacity-75 rounded-brand w-6 h-6 font-medium text-color-500 text-sm truncate disabled:cursor-default" as="button">
+                        <button type="button" class="inline-flex justify-center items-center gap-2 bg-transparent hover:bg-base-100 disabled:opacity-50 dark:disabled:opacity-75 rounded-brand w-6 h-6 font-medium text-base-500 text-sm truncate disabled:cursor-default" as="button">
                             <div>
                                 <x-icon name="lucide-x" class="size-4" />
                             </div>

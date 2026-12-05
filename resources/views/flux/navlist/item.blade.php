@@ -27,31 +27,31 @@ $classes = Flux::classes()
     ->add('h-10 lg:h-8 relative flex items-center gap-3 rounded-lg')
     ->add($square ? 'px-2.5!' : '')
     ->add('py-0 text-start w-full px-3 my-px')
-    ->add('text-zinc-500 dark:text-white/80')
+    ->add('text-gray-500 dark:text-white/80')
     ->add(match ($variant) {
         'outline' => match ($accent) {
             true => [
                 'data-current:text-(--color-accent-content) hover:data-current:text-(--color-accent-content)',
-                'data-current:bg-white dark:data-current:bg-white/[7%] data-current:border data-current:border-zinc-200 dark:data-current:border-transparent',
-                'hover:text-zinc-800 dark:hover:text-white dark:hover:bg-white/[7%] hover:bg-zinc-800/5 ',
+                'data-current:bg-white dark:data-current:bg-white/[7%] data-current:border data-current:border-gray-200 dark:data-current:border-transparent',
+                'hover:text-gray-800 dark:hover:text-white dark:hover:bg-white/[7%] hover:bg-gray-800/5 ',
                 'border border-transparent',
             ],
             false => [
-                'data-current:text-zinc-800 dark:data-current:text-zinc-100 data-current:border-zinc-200',
-                'data-current:bg-white dark:data-current:bg-white/10 data-current:border data-current:border-zinc-200 dark:data-current:border-white/10 data-current:shadow-xs',
-                'hover:text-zinc-800 dark:hover:text-white',
+                'data-current:text-gray-800 dark:data-current:text-gray-100 data-current:border-gray-200',
+                'data-current:bg-white dark:data-current:bg-white/10 data-current:border data-current:border-gray-200 dark:data-current:border-white/10 data-current:shadow-xs',
+                'hover:text-gray-800 dark:hover:text-white',
             ],
         },
         default => match ($accent) {
             true => [
                 'data-current:text-(--color-accent-content) hover:data-current:text-(--color-accent-content)',
-                'data-current:bg-zinc-800/[4%] dark:data-current:bg-white/[7%]',
-                'hover:text-zinc-800 dark:hover:text-white hover:bg-zinc-800/[4%] dark:hover:bg-white/[7%]',
+                'data-current:bg-gray-800/[4%] dark:data-current:bg-white/[7%]',
+                'hover:text-gray-800 dark:hover:text-white hover:bg-gray-800/[4%] dark:hover:bg-white/[7%]',
             ],
             false => [
-                'data-current:text-zinc-800 dark:data-current:text-zinc-100',
-                'data-current:bg-zinc-800/[4%] dark:data-current:bg-white/10',
-                'hover:text-zinc-800 dark:hover:text-white hover:bg-zinc-800/[4%] dark:hover:bg-white/10',
+                'data-current:text-gray-800 dark:data-current:text-gray-100',
+                'data-current:bg-gray-800/[4%] dark:data-current:bg-white/10',
+                'hover:text-gray-800 dark:hover:text-white hover:bg-gray-800/[4%] dark:hover:bg-white/10',
             ],
         },
     })
@@ -69,7 +69,7 @@ $classes = Flux::classes()
 
             <?php if ($iconDot): ?>
                 <div class="absolute top-[-2px] end-[-2px]">
-                    <div class="size-[6px] rounded-full bg-zinc-500 dark:bg-zinc-400"></div>
+                    <div class="size-[6px] rounded-full bg-gray-500 dark:bg-gray-400"></div>
                 </div>
             <?php endif; ?>
         </div>
@@ -88,7 +88,7 @@ $classes = Flux::classes()
             <?php endif; ?>
 
             <div class="absolute top-[-2px] end-[-2px]">
-                <div class="size-[6px] rounded-full bg-zinc-500 dark:bg-zinc-400"></div>
+                <div class="size-[6px] rounded-full bg-gray-500 dark:bg-gray-400"></div>
             </div>
         </div>
     <?php elseif (is_string($iconTrailing) && $iconTrailing !== ''): ?>

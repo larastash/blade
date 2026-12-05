@@ -22,15 +22,15 @@ $classes = Flux::classes()
     ->add('h-10 min-w-0 flex items-center px-2 in-data-flux-sidebar-collapsed-desktop:w-10 in-data-flux-sidebar-collapsed-desktop:px-0 in-data-flux-sidebar-collapsed-desktop:justify-center')
     ->add('in-data-flux-sidebar-collapsed-desktop:in-data-flux-sidebar-active:absolute')
     ->add('in-data-flux-sidebar-collapsed-desktop:in-data-flux-sidebar-active:opacity-0')
-    ->add($as === 'button' ? 'group select-none rounded-lg hover:bg-zinc-800/5 in-data-open:bg-zinc-800/5 dark:hover:bg-white/15 dark:in-data-open:bg-white/15' : '')
+    ->add($as === 'button' ? 'group select-none rounded-lg hover:bg-gray-800/5 in-data-open:bg-gray-800/5 dark:hover:bg-white/15 dark:in-data-open:bg-white/15' : '')
     ;
 
 $textClasses = Flux::classes()
-    ->add('min-w-0 text-sm font-medium truncate [:where(&)]:text-zinc-800 dark:[:where(&)]:text-zinc-100')
+    ->add('min-w-0 text-sm font-medium truncate [:where(&)]:text-gray-800 dark:[:where(&)]:text-gray-100')
     ;
 
 $iconClasses = Flux::classes()
-    ->add('shrink-0 text-zinc-400 group-hover:text-zinc-800 in-data-open:text-zinc-800 dark:text-white/80 dark:group-hover:text-white dark:in-data-open:text-white')
+    ->add('shrink-0 text-gray-400 group-hover:text-gray-800 in-data-open:text-gray-800 dark:text-white/80 dark:group-hover:text-white dark:in-data-open:text-white')
     ->add('in-data-flux-sidebar-collapsed-desktop:hidden')
     ->add($iconVariant === 'outline' ? 'size-4' : '')
     ;

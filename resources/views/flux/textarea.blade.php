@@ -26,8 +26,8 @@ $classes = Flux::classes()
         default => 'resize-y',
     } : 'resize-none')
     ->add($rows === 'auto' ? 'field-sizing-content' : '')
-    ->add('text-base sm:text-sm text-zinc-700 disabled:text-zinc-500 placeholder-zinc-400 disabled:placeholder-zinc-400/70 dark:text-zinc-300 dark:disabled:text-zinc-400 dark:placeholder-zinc-400 dark:disabled:placeholder-zinc-500')
-    ->add('border-zinc-200 border-b-zinc-300/80 dark:border-white/10')
+    ->add('text-base sm:text-sm text-gray-700 disabled:text-gray-500 placeholder-gray-400 disabled:placeholder-gray-400/70 dark:text-gray-300 dark:disabled:text-gray-400 dark:placeholder-gray-400 dark:disabled:placeholder-gray-500')
+    ->add('border-gray-200 border-b-gray-300/80 dark:border-white/10')
     ->add('data-invalid:shadow-none data-invalid:border-red-500 dark:data-invalid:border-red-500')
     ;
 @endphp

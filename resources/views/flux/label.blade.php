@@ -14,7 +14,7 @@
         ->add('inline-flex items-center')
         ->add('text-sm font-medium')
         ->add($srOnly ? 'sr-only' : '')
-        ->add('[:where(&)]:text-zinc-800 [:where(&)]:dark:text-white')
+        ->add('[:where(&)]:text-gray-800 [:where(&)]:dark:text-white')
         ->add('[&:has([data-flux-label-trailing])]:flex')
         ;
 @endphp
@@ -23,7 +23,7 @@
     {{ $slot }}
 
     <?php if (is_string($badge)): ?>
-        <span class="ms-1.5 text-zinc-800/70 text-xs bg-zinc-800/5 px-1.5 py-1 -my-1 rounded-[4px] dark:bg-white/10 dark:text-zinc-300" aria-hidden="true">
+        <span class="ms-1.5 text-gray-800/70 text-xs bg-gray-800/5 px-1.5 py-1 -my-1 rounded-[4px] dark:bg-white/10 dark:text-gray-300" aria-hidden="true">
             {{ $badge }}
         </span>
     <?php elseif ($badge): ?>
@@ -33,7 +33,7 @@
     <?php endif; ?>
 
     <?php if ($aside): ?>
-        <span class="ms-1.5 text-zinc-800/70 text-xs bg-zinc-800/5 px-1.5 py-1 -my-1 rounded-[4px] dark:bg-white/10 dark:text-zinc-300" aria-hidden="true">
+        <span class="ms-1.5 text-gray-800/70 text-xs bg-gray-800/5 px-1.5 py-1 -my-1 rounded-[4px] dark:bg-white/10 dark:text-gray-300" aria-hidden="true">
             {{ $aside }}
         </span>
     <?php endif; ?>

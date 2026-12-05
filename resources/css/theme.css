@@ -8,3 +8,44 @@
     25% { transform: translateX(-6px); }
     75% { transform: translateX(6px); }
 }
+
+/*
+ * Адаптивная палитра base-* (инвертируется в .dark)
+ * 0–200: фоны и поверхности
+ * 200–400: границы, разделители и иконки
+ * 500+: текст и контрастные акценты (правило контраста: разница с фоном ≥ 500)
+ */
+@theme {
+  --color-base-0: var(--color-white);       /* Высший слой: карточки, модалки, инпуты */
+  --color-base-50: var(--color-gray-50);    /* Мягкая подложка, вложенные блоки */
+  --color-base-100: var(--color-gray-100);  /* Базовый фон страницы (body), :hover */
+  --color-base-200: var(--color-gray-200);  /* Основные границы (border), разделители */
+  --color-base-300: var(--color-gray-300);  /* Акцентные границы (инпуты, hover:border) */
+  --color-base-400: var(--color-gray-400);  /* Плейсхолдеры, второстепенные иконки, disabled */
+  --color-base-500: var(--color-gray-500);  /* Нейтральный серый (не меняется в .dark) */
+  --color-base-600: var(--color-gray-600);  /* Второстепенный текст, подписи, мета-данные */
+  --color-base-700: var(--color-gray-700);  /* Обычный текст в кнопках, меню, описаниях */
+  --color-base-800: var(--color-gray-800);  /* Контрастный текст, подзаголовки */
+  --color-base-900: var(--color-gray-900);  /* Основной текст страницы, заголовки карточек */
+  --color-base-950: var(--color-gray-950);  /* Максимальный акцент, H1 */
+  --color-base-1000: var(--color-black);    /* Абсолютный контраст, инверсные кнопки */
+}
+
+@layer theme {
+  .dark {
+    --color-base-0: var(--color-black);
+    --color-base-50: var(--color-gray-950);
+    --color-base-100: var(--color-gray-900);
+    --color-base-200: var(--color-gray-800);
+    --color-base-300: var(--color-gray-700);
+    --color-base-400: var(--color-gray-600);
+    --color-base-500: var(--color-gray-500);
+    --color-base-600: var(--color-gray-400);
+    --color-base-700: var(--color-gray-300);
+    --color-base-800: var(--color-gray-200);
+    --color-base-900: var(--color-gray-100);
+    --color-base-950: var(--color-gray-50);
+    --color-base-1000: var(--color-white);
+  }
+}
+
